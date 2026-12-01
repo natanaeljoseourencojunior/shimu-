@@ -1,0 +1,127 @@
+/* RESET DO CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --cor-fundo-1: #0f2a1d00;
+  --cor-fundo-2: #00ef68f1;
+  --cor-cartao: #046656;
+  --cor-texto: #f8fafc;
+  --cor-texto-suave: #94a3b8;
+  --cor-destaque: #38bdf8;
+  --cor-botao: #334155;
+  --cor-botao-hover: #475569;
+  --cor-borda: rgba(255, 255, 255, 0.12);
+}
+
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: linear-gradient(165deg,rgb(5, 99, 58) 0%, rgb(9, 167, 127) 50%, rgb(2, 56, 46) 100%);
+  color: var(--cor-texto);
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 16px;
+}
+
+.cartao {
+  width: 100%;
+  max-width: 460px;
+  background-color: #1e293b;
+  border: 1px solid var(--cor-borda);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+}
+
+.topo-cartao {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.badge-online {
+  font-size: 0.8rem;
+  color: #4ade80;
+  font-weight: 600;
+}
+
+
+/* 4. FLEXBOX + IMAGEM: PERFIL E AVATAR REDONDO */
+.perfil {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.avatar {
+  width: 112px;
+  height: 112px;
+  border-radius: 70%;       /* Deixa a foto perfeitamente redonda */
+  object-fit: cover;        /* Evita que a foto fique esticada */
+  border: 3px solid var(--cor-destaque);
+  margin-bottom: 6px;
+}
+
+.perfil h1 {
+  font-size: 1.6rem;
+  color: var(--cor-texto);
+}
+
+.arroba {
+  color: var(--cor-destaque);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.bio {
+  color: var(--cor-texto-suave);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-top: 4px;
+}
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
